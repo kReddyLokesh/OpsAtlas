@@ -27,8 +27,8 @@ async function seed() {
 
   const passwordHash = await bcrypt.hash('DemoPass123!', 10);
   const [alice, bob] = await User.create([
-    { name: 'Alice Chen (Sample)', email: 'alice@opsatlas.local', passwordHash, role: 'admin' },
-    { name: 'Bob Rivera (Sample)', email: 'bob@opsatlas.local', passwordHash, role: 'engineer' }
+    { name: 'Alice Chen', email: 'alice@opsatlas.local', passwordHash, role: 'admin' },
+    { name: 'Bob Rivera', email: 'bob@opsatlas.local', passwordHash, role: 'engineer' }
   ]);
 
   const [authSvc, userDb, billingSvc, apiGateway, checkoutWeb, notifWorker] = await Service.create([
@@ -39,7 +39,7 @@ async function seed() {
       environment: 'production',
       criticality: 'critical',
       status: 'active',
-      tags: ['sample', 'security', 'core']
+      tags: ['security', 'core']
     },
     {
       name: 'user-postgres',
@@ -48,7 +48,7 @@ async function seed() {
       environment: 'production',
       criticality: 'critical',
       status: 'active',
-      tags: ['sample', 'database']
+      tags: ['database']
     },
     {
       name: 'billing-api',
@@ -57,7 +57,7 @@ async function seed() {
       environment: 'production',
       criticality: 'high',
       status: 'active',
-      tags: ['sample', 'payments']
+      tags: ['payments']
     },
     {
       name: 'api-gateway',
@@ -66,7 +66,7 @@ async function seed() {
       environment: 'production',
       criticality: 'critical',
       status: 'active',
-      tags: ['sample', 'edge']
+      tags: ['edge']
     },
     {
       name: 'checkout-frontend',
@@ -75,7 +75,7 @@ async function seed() {
       environment: 'production',
       criticality: 'high',
       status: 'active',
-      tags: ['sample', 'web']
+      tags: ['web']
     },
     {
       name: 'notification-worker',
@@ -84,7 +84,7 @@ async function seed() {
       environment: 'staging',
       criticality: 'medium',
       status: 'active',
-      tags: ['sample', 'worker']
+      tags: ['worker']
     }
   ]);
 

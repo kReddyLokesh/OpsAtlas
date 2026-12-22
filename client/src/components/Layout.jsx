@@ -64,7 +64,6 @@ export function Layout() {
           <span className="muted">
             Internal Engineering Operations Portal &bull; Directed edge: <strong>Source depends on Target</strong>
           </span>
-          <span className="badge badge-blue">MERN MVP</span>
         </header>
         <main className="page-content">
           <Outlet />

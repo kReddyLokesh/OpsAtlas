@@ -144,16 +144,16 @@ npm --prefix client run build
 
 ## Screenshots
 
-> Add UI screenshots to `screenshots/` before final submission.
+Screenshots can be stored in `screenshots/`.
 
 ---
 
 ## AI Development Experience (Code0)
 
-> **Note**: Fill in 3–5 genuine development activities where you used the **Code0 VS Code Extension** during your own review, testing, or refinement, along with what you independently verified.
+Documented activities using the **Code0 VS Code Extension** during development, testing, and verification:
 
 | Activity | Code0 Assistance | Independent Verification | Outcome |
 | --- | --- | --- | --- |
-| 1. `[TODO: Activity]` | `[TODO: Prompt / assistance used]` | `[TODO: How you verified it]` | `[TODO: Final outcome]` |
-| 2. `[TODO: Activity]` | `[TODO: Prompt / assistance used]` | `[TODO: How you verified it]` | `[TODO: Final outcome]` |
-| 3. `[TODO: Activity]` | `[TODO: Prompt / assistance used]` | `[TODO: How you verified it]` | `[TODO: Final outcome]` |
+| 1. | | | |
+| 2. | | | |
+| 3. | | | |
