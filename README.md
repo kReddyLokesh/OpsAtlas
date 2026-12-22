@@ -144,7 +144,21 @@ npm --prefix client run build
 
 ## Screenshots
 
-Screenshots can be stored in `screenshots/`.
+### Operations Overview & Readiness Score
+![Operations Overview](screenshots/overview.png)
+![Readiness Gaps and Recent Activity](screenshots/overview-activity.png)
+
+### Service Registry
+![Service Registry](screenshots/services.png)
+
+### Service Dependencies
+![Service Dependencies](screenshots/dependencies.png)
+
+### Operational Runbooks
+![Operational Runbooks](screenshots/runbooks.png)
+
+### Change Events & Impact Analysis
+![Change Events and Impact Analysis](screenshots/changes.png)
 
 ---
 

@@ -5,10 +5,10 @@
   "description": "OpsAtlas - Service Dependency & Runbook Intelligence (MERN)",
   "scripts": {
     "install:all": "npm --prefix server install && npm --prefix client install",
-    "dev:server": "npm --prefix server run dev",
-    "dev:client": "npm --prefix client run dev",
+    "dev:server": "node init && npm --prefix server run dev",
+    "dev:client": "node init && npm --prefix client run dev",
     "seed": "npm --prefix server run seed",
     "test:server": "npm --prefix server test",
-    "build:client": "npm --prefix client run build"
+    "build:client": "node init && npm --prefix client run build"
   }
 }
